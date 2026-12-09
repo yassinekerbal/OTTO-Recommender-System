@@ -1,0 +1,16 @@
+# Data processing
+numpy
+pandas
+polars
+pyarrow
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Deep Learning
+torch
+
+# Visualization and utilities
+matplotlib
+tqdm
