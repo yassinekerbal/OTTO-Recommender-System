@@ -172,6 +172,12 @@ Lien officiel :
 
 [OTTO – Multi-Objective Recommender System](https://www.kaggle.com/competitions/otto-recommender-system)
 
-## 11. Auteur
+## 11. Présentation vidéo
+
+Lien de la vidéo de présentation du projet :
+
+[Voir la présentation vidéo](https://drive.google.com/file/d/1vT7Q5fArWH5CwxHa1AI-EfqUe00PY2MD/view?usp=sharing)
+
+## 12. Auteur
 
 Projet académique réalisé dans le cadre du cours consacré au Machine Learning et aux systèmes de recommandation.
